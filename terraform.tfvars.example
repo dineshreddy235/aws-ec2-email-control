@@ -1,0 +1,16 @@
+aws_region                = "us-east-1"
+resource_prefix           = "demo"
+notification_sender_email = "your-verified-ses-email@company.com"
+
+users = [
+  {
+    username = "john"
+    email    = "john@company.com"
+    password = "TempPassword123!"
+  },
+  {
+    username = "jane"
+    email    = "jane@company.com"
+    password = "TempPassword456!"
+  }
+]

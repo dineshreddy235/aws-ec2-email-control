@@ -1,0 +1,21 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+*.lock.hcl
+.terraform/
+.terraform.lock.hcl
+override.tf
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Sensitive files
+terraform.tfvars
+.env
+*.pem
+
+# Lambda build packages
+*.zip
